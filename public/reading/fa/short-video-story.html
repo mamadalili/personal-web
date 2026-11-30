@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>
+    document.addEventListener('error', event => {
+      const asset = event.target;
+      const script = asset.tagName === 'SCRIPT' && asset.src;
+      const style = asset.tagName === 'LINK' && asset.rel === 'stylesheet';
+      if ((!script && !style) || asset.parentNode !== document.head) return;
+      const url = new URL(script ? asset.src : asset.href);
+      const attempt = Number(asset.dataset.loadAttempt || 0) + 1;
+      if (url.origin !== location.origin || attempt > 2) return;
+      setTimeout(() => {
+        if (!asset.isConnected) return;
+        const next = document.createElement(script ? 'script' : 'link');
+        for (const {name, value} of asset.attributes) next.setAttribute(name, value);
+        next.dataset.loadAttempt = String(attempt);
+        url.searchParams.set('retry', String(Date.now()));
+        next[script ? 'src' : 'href'] = url.href;
+        const replace = () => asset.replaceWith(next);
+        if (script && asset.defer && document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', replace, {once:true});
+        } else replace();
+      }, attempt * 500);
+    }, true);
+  </script>
+  <script>if (location.pathname.includes('/reading/')) {const u=new URL('../../article.html',location.href);u.search=location.search;u.searchParams.set('lang','fa');u.searchParams.set('post','short-video-story');u.hash=location.hash;history.replaceState(null,'',u)}</script>
+  <meta name="theme-color" content="#1c0998">
+  <meta name="color-scheme" content="only light">
+  <script src="/day-night.js?v=20261110-session"></script>
+  <meta name="description" content="بین یک نمای زیبا از غذا و ویدیویی که موقع ناهار برای همکارت می‌فرستی چه فرقی هست؟ از آشپزخانه یک رستوران شروع کن و پشت میز تدوین، خودت پنج قاب را کنار هم بگذار.">
+  <title>این ویدیو را برای کی می‌فرستی؟ پنج تصمیم در تدوین ویدیوی کوتاه — محمدرضا دلیلی</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="preload" href="/fonts/Vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio.css?v=20261102-performance">
+  <link rel="stylesheet" href="/site-theme.css?v=20261110-manual">
+  <link rel="stylesheet" href="/blog.css?v=20261101-content-system">
+  <link rel="stylesheet" href="/blog-solo.css">
+  <link rel="stylesheet" href="/blog-market.css?v=20261031-original-visuals">
+  <link rel="stylesheet" href="/blog-data-motion.css?v=20261102-unit-objects">
+  <script src="/portfolio.js?v=20261110-recovery" defer></script>
+  <link rel="stylesheet" href="/color-mode.css?v=20261110-manual">
+  <link rel="canonical" href="https://mrdalili.ir/article.html?post=short-video-story&amp;lang=fa">
+  <link id="journal-reading-style" rel="stylesheet" href="/journal-reading.css">
+</head>
+<body data-page="article" data-current-page="article">
+  <a href="#main" class="skip">رفتن به محتوای اصلی / Skip to content</a>
+  <header class="site-header"><a class="brand" href="/?lang=fa" aria-label="Mohamad Reza Dalili"><span class="brand-mark"><span class="brand-logo" aria-hidden="true"><img src="/assets/brand/monogram.svg" width="64" height="64" alt=""></span></span><span class="brand-identity"><span id="brand-name">محمدرضا دلیلی</span><span class="professional-title header-role" id="brand-role"><span>مارکتر و اپراتور هوش‌مصنوعی</span><span class="title-shine" aria-hidden="true">مارکتر و اپراتور هوش‌مصنوعی</span></span></span></a><div class="header-end"><span id="header-label">پورتفولیوی شخصی</span><day-night-switch></day-night-switch><button id="language" type="button" lang="en" aria-label="Switch to English">English <span aria-hidden="true">↗</span></button></div></header>
+  <main id="main" tabindex="-1" class="page-layout article-page editorial-story reading-edition" data-reading-lang="fa" data-reading-post="short-video-story" data-reading-src="/assets/posts/short-video-story-65d342e1160fb137.json">
+    <header class="edition-hero"><div class="edition-copy">
+    <a class="edition-topic" href="/blog.html?lang=fa">مجله</a>
+    <h1><span>این ویدیو را</span> <span class="edition-accent">برای کی می‌فرستی؟</span></h1><p class="edition-deck">پنج تصمیم در تدوین ویدیوی کوتاه</p>
+    <p class="edition-intro">بین یک نمای زیبا از غذا و ویدیویی که موقع ناهار برای همکارت می‌فرستی چه فرقی هست؟ از آشپزخانه یک رستوران شروع کن و پشت میز تدوین، خودت پنج قاب را کنار هم بگذار.</p><div class="article-byline"><img src="/images/myphoto-avatar-v1.webp" width="32" height="32" alt=""><span>محمدرضا دلیلی</span><span aria-hidden="true">·</span><span>۵ دقیقه با تمرین</span><time datetime="2026-11-30">۹ آذر ۱۴۰۵</time></div></div>
+    <figure class="edition-art"><img src="/assets/blog/short-video-story-film.webp" width="1008" height="672" alt="روی میز تدوین، نوار فیلم دور دو ساندویچ و ظرف سس پیچیده است." decoding="async" fetchpriority="high"></figure></header>
+    <div class="article-layout"><aside class="article-sidebar"><details class="article-outline" ><summary><span>در این مقاله</span><output data-reading-label>۰٪</output></summary><progress value="0" max="100" aria-label="پیشرفت خواندن"></progress><nav class="article-toc" aria-label="در این مقاله"><a href="#chef">یک سؤال جلوی پیشخوان</a><a href="#first-shot">قبل از ضبط، جواب را پیدا کن</a><a href="#editing-desk">پنج قاب روی میز تدوین</a><a href="#cut-test">اگر یک نما جا مانده باشد</a><a href="#after-publishing">بعد از انتشار، کجا را دوباره نگاه کنی؟</a><a href="#sources">منابع و روش</a></nav></details></aside>
+      <article class="article-body"><section id="chef" class="article-section"><h2>یک سؤال جلوی پیشخوان</h2><p>توآن له برای یک رستوران ژاپنی ویدیو تدوین می‌کرد. از غذاها نماهای دقیق می‌گرفت و رویشان موسیقی می‌گذاشت. بیننده می‌توانست با تماشای همان چند ثانیه اول بفهمد بشقاب چقدر زیباست و رد شود. یک روز شروع فیلم را عوض کردند. کسی جلوی دوربین سراغ آشپز رفت و از او خواست همان‌جا چیزی مخصوص برایش درست کند.</p><p>غذا هنوز موضوع فیلم بود، اما این بار جواب پیش آشپز بود. تماشاگر می‌دانست چه اتفاقی را دنبال کند و برای فهمیدن جواب باید می‌ماند. توآن له این تجربه را با دو عدد تعریف می‌کند.</p><figure class="reported-views"><figcaption>بازدید دو ویدیو با قالب پرسش از آشپز</figcaption><p>ویدیوهای قبلی معمولاً حدود ۲۰۰ تا ۳۰۰ بازدید داشتند.</p>
+    <div class="views-bars chart-plot"><div class="views-row" data-views="1800000">
+    <span>ویدیوی اول</span><strong>۱٬۸۰۰٬۰۰۰</strong>
+    <div class="views-track" aria-hidden="true"><i data-entry-series="bars" style="inline-size:90%"></i></div></div><div class="views-row" data-views="2000000">
+    <span>ویدیوی دوم</span><strong>۲٬۰۰۰٬۰۰۰</strong>
+    <div class="views-track" aria-hidden="true"><i data-entry-series="bars" style="inline-size:100%"></i></div></div></div>
+    <details><summary>جدول اعداد و مبنای مقایسه</summary><table><caption>بازدید دو ویدیو با قالب پرسش از آشپز</caption><thead><tr><th scope="col">ویدیو</th><th scope="col">بازدید</th></tr></thead><tbody><tr><th scope="row">ویدیوی اول</th><td>۱٬۸۰۰٬۰۰۰</td></tr><tr><th scope="row">ویدیوی دوم</th><td>۲٬۰۰۰٬۰۰۰</td></tr></tbody></table>
+    <p>هر میله بازدید یک ویدیو را روی محوری از صفر تا دو میلیون نشان می‌دهد. برای ویدیوهای قبلی فقط یک بازه تقریبی داریم. منبع هر سه عدد، روایت خود توآن له است.</p></details></figure><p>این اختلاف ارزش بررسی دارد. از روی بازدید نمی‌شود فهمید چند نفر تا آخر ماندند، فیلم را فرستادند یا به رستوران رفتند. نویسنده درباره هزینه پخش، بازه شمارش و فروش عددی نداده است. چیزی که می‌شود از این تجربه قرض گرفت، <strong>سؤال اول فیلم</strong> است.</p></section><section id="first-shot" class="article-section"><h2>قبل از ضبط، جواب را پیدا کن</h2><p>فرض کن می‌خواهی از بستن ناهار برای محل کار فیلم بگیری. «امروز دو ساندویچ درست می‌کنم» موضوع را معرفی می‌کند. «اگر سس یکی را از صبح بریزم و سس دیگری را ظهر اضافه کنم، نانشان موقع ناهار چه فرقی دارد؟» برای فیلم یک پایان قابل ضبط می‌سازد. حالا می‌دانی ظهر باید هر دو را با خودت داشته باشی.</p><p>جورج لوونستاین در مقاله‌اش درباره کنجکاوی توضیح می‌دهد چطور فهمیدن اینکه چیزی را نمی‌دانیم می‌تواند ما را دنبال جواب بکشاند. در تدوین، کاربردش ساده است. هر دو ساندویچ و ظرف سس را نشان بده تا مخاطب بفهمد دقیقاً منتظر فهمیدن چیست.</p></section><section id="editing-desk" class="article-section"><h2>پنج قاب روی میز تدوین</h2><p>توآن له مسیر تماشا را به پنج تصمیم تقسیم می‌کند. اینجا هر تصمیم را با یک نمای پیشنهادی از همان ناهار امتحان کن. عکس‌ها طرح فیلم‌اند. نتیجه مقایسه را روز ضبط مشخص می‌کنی.</p><fieldset class="cut-desk" aria-describedby="lunch-cut-fa-hint"><legend>قاب‌های فیلم ناهار</legend>
+    <p id="lunch-cut-fa-hint">یک قاب را انتخاب کن و ببین چه چیزی به داستان اضافه می‌کند.</p><div class="cut-timeline"><input type="radio" name="lunch-cut-fa" id="lunch-cut-fa-stop" value="stop" aria-controls="lunch-cut-fa-stop-panel" aria-describedby="lunch-cut-fa-stop-title" checked>
+      <label for="lunch-cut-fa-stop" id="lunch-cut-fa-stop-label"><img src="/assets/blog/lunch-cut-stop.webp" alt="" loading="lazy" width="600" height="400"><span>مکث</span></label><input type="radio" name="lunch-cut-fa" id="lunch-cut-fa-stay" value="stay" aria-controls="lunch-cut-fa-stay-panel" aria-describedby="lunch-cut-fa-stay-title">
+      <label for="lunch-cut-fa-stay" id="lunch-cut-fa-stay-label"><img src="/assets/blog/lunch-cut-stay.webp" alt="" loading="lazy" width="600" height="400"><span>ماندن</span></label><input type="radio" name="lunch-cut-fa" id="lunch-cut-fa-feel" value="feel" aria-controls="lunch-cut-fa-feel-panel" aria-describedby="lunch-cut-fa-feel-title">
+      <label for="lunch-cut-fa-feel" id="lunch-cut-fa-feel-label"><img src="/assets/blog/lunch-cut-feel.webp" alt="" loading="lazy" width="600" height="400"><span>هم‌حسی</span></label><input type="radio" name="lunch-cut-fa" id="lunch-cut-fa-finish" value="finish" aria-controls="lunch-cut-fa-finish-panel" aria-describedby="lunch-cut-fa-finish-title">
+      <label for="lunch-cut-fa-finish" id="lunch-cut-fa-finish-label"><img src="/assets/blog/lunch-cut-finish.webp" alt="" loading="lazy" width="600" height="400"><span>پایان</span></label><input type="radio" name="lunch-cut-fa" id="lunch-cut-fa-send" value="send" aria-controls="lunch-cut-fa-send-panel" aria-describedby="lunch-cut-fa-send-title">
+      <label for="lunch-cut-fa-send" id="lunch-cut-fa-send-label"><img src="/assets/blog/lunch-cut-send.webp" alt="" loading="lazy" width="600" height="400"><span>فرستادن</span></label><div class="cut-panel" id="lunch-cut-fa-stop-panel" data-shot="stop" role="region" aria-labelledby="lunch-cut-fa-stop-label">
+      <img src="/assets/blog/lunch-cut-stop.webp" width="600" height="400" alt="دو ساندویچ کنار ظرف سس روی میز صبحانه" loading="lazy" decoding="async">
+      <div><h3 id="lunch-cut-fa-stop-title">کدام را برای ناهار برمی‌داری؟</h3><p>دو ساندویچ یکسان را کنار ظرف کوچک سس بگذار. هر سه از همان قاب اول دیده شوند.</p><p class="cut-reason">تماشاگر با یک انتخاب آشنا روبه‌رو می‌شود. هنوز نمی‌داند سس چه فرقی در ناهار ایجاد می‌کند.</p></div></div><div class="cut-panel" id="lunch-cut-fa-stay-panel" data-shot="stay" role="region" aria-labelledby="lunch-cut-fa-stay-label">
+      <img src="/assets/blog/lunch-cut-stay.webp" width="600" height="400" alt="قاشق بالای یکی از ساندویچ‌ها و ظرف کوچک سس کنار دیگری" loading="lazy" decoding="async">
+      <div><h3 id="lunch-cut-fa-stay-title">فقط جای سس را عوض کن</h3><p>سس را روی نان اول بریز. سهم ساندویچ دوم را توی ظرف دربسته بگذار. روی تصویر بنویس «ظهر بازشان می‌کنم».</p><p class="cut-reason">حالا تماشاگر هم فرق دو بسته را می‌داند، هم می‌داند جواب را کی می‌گیرد.</p></div></div><div class="cut-panel" id="lunch-cut-fa-feel-panel" data-shot="feel" role="region" aria-labelledby="lunch-cut-fa-feel-label">
+      <img src="/assets/blog/lunch-cut-feel.webp" width="600" height="400" alt="دست‌ها در حال پیچیدن ساندویچ برای بردن به محل کار" loading="lazy" decoding="async">
+      <div><h3 id="lunch-cut-fa-feel-title">ناهار قرار است توی کیف بماند</h3><p>ساندویچ‌ها را بپیچ و کنار دفتر کارت بگذار. برای این نما همان صدای تا خوردن کاغذ کافی است.</p><p class="cut-reason">کسی که صبح ناهارش را می‌بندد، حالا موقعیت خودش را می‌بیند. یک حرکت دست کار چند صفت تبلیغاتی را انجام می‌دهد.</p></div></div><div class="cut-panel" id="lunch-cut-fa-finish-panel" data-shot="finish" role="region" aria-labelledby="lunch-cut-fa-finish-label">
+      <img src="/assets/blog/lunch-cut-finish.webp" width="600" height="400" alt="دو برش ساندویچ روی میز کار برای مقایسه بافت نان" loading="lazy" decoding="async">
+      <div><h3 id="lunch-cut-fa-finish-title">وقت باز کردن هر دو بسته است</h3><p>ظهر هر دو را در یک نور برش بزن. سطح نان‌ها را کنار هم بگیر و بگذار نتیجه همان روز دیده شود.</p><p class="cut-reason">تصویر آخر باید جواب سؤال اول را بدهد. اگر تفاوتی ندیدی، همان هم پایان معتبری برای فیلم است.</p></div></div><div class="cut-panel" id="lunch-cut-fa-send-panel" data-shot="send" role="region" aria-labelledby="lunch-cut-fa-send-label">
+      <img src="/assets/blog/lunch-cut-send.webp" width="600" height="400" alt="دست یک همکار که برای برداشتن ناهار جلو آمده است" loading="lazy" decoding="async">
+      <div><h3 id="lunch-cut-fa-send-title">حالا یاد چه کسی افتادی؟</h3><p>فیلم را با دست همکاری تمام کن که یکی را برای ناهار برمی‌دارد. در کپشن بپرس «تو سس را جدا می‌بری؟»</p><p class="cut-reason">کسی که هر روز با او ناهار می‌خوری دلیل مشخصی برای دیدن این فیلم دارد. موقع تدوین، همان یک نفر را در ذهن داشته باش.</p></div></div></div></fieldset></section><section id="cut-test" class="article-section"><h2>اگر یک نما جا مانده باشد</h2><p>فرض کن نمای صبح را داری، پیچیدن ناهار را هم گرفته‌ای و آخر فیلم همکارت را می‌بینیم که یک ساندویچ برمی‌دارد. برای یک برداشت دیگر وقت داری.</p><div data-reading-slot><details class="article-disclosure"><summary>کدام برداشت جواب سؤال اول فیلم را کامل می‌کند؟</summary><p><strong>نمای نزدیک هر دو برش نان موقع ناهار</strong> همین نما کم است. هر دو را هم‌زمان و در نور یکسان بگیر تا تماشاگر خودش بافت نان را مقایسه کند.</p><p><strong>نمای آهسته ریختن سس در صبح</strong> این نما علت تفاوت احتمالی را نشان می‌دهد. هنوز باید نشان بدهی ظهر بر سر نان هر کدام چه آمد.</p><p><strong>لبخند همکار بعد از اولین گاز</strong> حس همکارت را می‌فهمیم. از این لبخند نمی‌شود فهمید دو روش بسته‌بندی چه فرقی ایجاد کرده‌اند.</p></details></div></section><section id="after-publishing" class="article-section"><h2>بعد از انتشار، کجا را دوباره نگاه کنی؟</h2><p>اگر ابزار انتشار نمودار ماندگاری دارد، لحظه افت را با همان ثانیه در فیلم تطبیق بده. مثلاً اگر افت درست بعد از بسته شدن کیف است، ببین چند نما بین آن لحظه و باز کردن ناهار گذاشته‌ای. در یک تدوین آزمایشی فقط یکی از نماهای تکراری را بردار.</p><p>قبل از مقایسه، برای هر دو نسخه یک بازه یکسان انتخاب کن. اگر هدف فرستادن برای دیگری است، <strong>تعداد ارسال به ازای هر هزار بازدید</strong> را بخوان. برای سنجش تماشای پایان، نسبت تماشای کامل را جدا ببین. این دو سؤال می‌توانند جواب‌های متفاوت داشته باشند.</p><details class="article-disclosure"><summary>ارسال به ازای هزار بازدید را چطور حساب کنم؟</summary><p>تعداد ارسال ثبت‌شده را بر تعداد بازدید همان ویدیو در همان بازه تقسیم کن و در ۱۰۰۰ ضرب کن. اگر بازدید صفر است، نسبت تعریف نمی‌شود. اگر پلتفرم فقط «اشتراک‌گذاری» کلی می‌دهد، همین عنوان را گزارش کن. مقایسه دو انتشار عادی می‌تواند سرنخ بدهد، اما مخاطب و شیوه پخش هم روی نتیجه اثر دارند.</p></details><p>جونا برگر و کاترین میلکمن رابطه احساسات و اشتراک‌گذاری را روی مقاله‌های نیویورک تایمز مطالعه کردند. برای ویدیوی ناهار نرخ ارسال از پیش معلوم نیست. قبل از انتشار فیلم را برای یک همکار پخش کن. بعد از تمام شدن فقط بپرس «اگر قرار بود این را برای کسی بفرستی، کی به ذهنت می‌رسید؟» دلیل انتخابش را بشنو.</p></section>
+      <section id="sources" class="article-section article-sources"><h2>منابع و روش</h2><p>مثال رستوران و آمار بازدید از توآن له است. داستان ناهار و عکس‌های بازسازی‌شده برای تمرین همین مقاله ساخته شده‌اند.</p><div class="source-ledger"><div class="source-card" id="source-tuan-le"><span class="source-kind">یادداشت تحلیلی</span><h3><a href="https://x.com/tuanle/status/2127094045239566601" target="_blank" rel="noopener noreferrer">روایت توآن له از تدوین ویدیوی کوتاه <span aria-hidden="true">↗</span></a></h3><div class="source-meta"><span>Tuan Le</span><time datetime="2026-11-29">۸ آذر ۱۴۰۵</time></div><p>منبع پنج مرحله، مثال آشپز و آمار بازدید دو ویدیو. این اعداد را خود سازنده گزارش کرده است.</p></div><div class="source-card" id="source-curiosity"><span class="source-kind">گزارش پژوهشی</span><h3><a href="https://doi.org/10.1037/0033-2909.116.1.75" target="_blank" rel="noopener noreferrer">جورج لوونستاین و نقش شکاف اطلاعاتی در کنجکاوی <span aria-hidden="true">↗</span></a></h3><div class="source-meta"><span>Psychological Bulletin · 1994</span></div><p>مرور پژوهش‌های کنجکاوی و صورت‌بندی نظری شکاف اطلاعاتی.</p></div><div class="source-card" id="source-sharing"><span class="source-kind">گزارش پژوهشی</span><h3><a href="https://doi.org/10.1509/jmr.10.0353" target="_blank" rel="noopener noreferrer">چه چیزی محتوا را میان خوانندگان می‌گرداند؟ <span aria-hidden="true">↗</span></a></h3><div class="source-meta"><span>Journal of Marketing Research · 2012</span></div><p>مطالعه برگر و میلکمن درباره احساسات و اشتراک‌گذاری مقاله‌ها. داده‌های این مطالعه مربوط به ویدیوهای رستوران نیست.</p></div></div></section>
+      <section class="article-related"><h2>ادامه مسیر</h2><div><a href="/article.html?post=ai-video-production&amp;lang=fa"><h3>از ایده تا تدوین نهایی ویدیو</h3><p>وقتی فهرست نماها آماده شد، روند تولید ویدیوی بعدی‌ات را بچین.</p><span aria-hidden="true">↗</span></a></div></section></article>
+    </div>
+    <dialog class="article-dialog" aria-labelledby="article-dialog-title"><div class="dialog-top"><span class="small-label">بلاگ</span><button type="button" data-dialog-close autofocus>بستن <span aria-hidden="true">×</span></button></div><h2 id="article-dialog-title"></h2><div class="dialog-content"></div></dialog></main>
+  <picture class="page-coast" aria-hidden="true">
+    <source media="(max-width: 680px)" srcset="/assets/brand/coastal-print-mobile.webp">
+    <img src="/assets/brand/coastal-print.webp" width="2172" height="724" alt="" loading="lazy" decoding="async">
+  </picture>
+  <footer id="footer" class="footer"></footer>
+  <noscript><nav class="noscript" aria-label="صفحه‌ها"><a href="/?lang=fa">خانه</a> <a href="/strategy.html?lang=fa">راهکارها</a> <a href="/blog.html?lang=fa">بلاگ</a> <a href="/profile.html?lang=fa">CV</a> <a href="/contact.html?lang=fa">تماس</a> <a href="/article.html?post=short-video-story&amp;lang=en">English</a></nav></noscript>
+</body>
+</html>

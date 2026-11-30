@@ -66,7 +66,8 @@ test('every public article and both archives can be read from the first HTML res
     for(const item of live){
       assert.ok(archive.includes(`href="/article.html?post=${item.slug}&amp;lang=${lang}"`));
       const html=files.get('reading/'+lang+'/'+item.slug+'.html');
-      assert.ok(html.includes('<h1>'+escapeHTML(item[lang].title)+'</h1>'));
+      const headings = [...html.matchAll(/<h1>([\s\S]*?)<\/h1>/g)].map(match => match[1].replace(/<[^>]*>/g, ''));
+      assert.deepEqual(headings, [escapeHTML(item[lang].title)], lang + '/' + item.slug);
       assert.ok(html.includes('myphoto-avatar-v1.webp'));
       for (const section of item.sections) {
         const heading = '<h2>' + escapeHTML(section[lang].title) + '</h2>';

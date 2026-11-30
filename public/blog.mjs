@@ -42,6 +42,13 @@ export async function mountBlog(root, { language = 'fa', mode = 'index', templat
     return;
   }
   const a = article[lang];
+  if (!template && a.standaloneEdition) {
+    const edition = new URL('/reading/' + lang + '/' + article.slug + '.html', location.origin);
+    edition.search = location.search;
+    edition.hash = location.hash;
+    location.replace(edition);
+    return;
+  }
   document.title = `${a.seoTitle || `${a.title} — ${t.blog}`} — ${lang==='fa'?'محمدرضا دلیلی':'Mohamad Reza Dalili'}`;
   document.querySelector('meta[name="description"]').content = a.excerpt;
   const blocks = new Map(), states = new Map();
@@ -78,6 +85,15 @@ export async function mountBlog(root, { language = 'fa', mode = 'index', templat
   root.classList.remove('market-story','blog-index');
   root.classList.add('article-page');
   root.classList.toggle('editorial-story', Boolean(a.subtitle));
+  const edition = article.layout === 'journal-reading';
+  root.classList.toggle('reading-edition', edition);
+  if (edition && !document.getElementById('journal-reading-style')) {
+    const sheet = document.createElement('link');
+    sheet.id = 'journal-reading-style';
+    sheet.rel = 'stylesheet';
+    sheet.href = '/journal-reading.css';
+    document.head.append(sheet);
+  }
   const openOutline=matchMedia('(min-width:761px)').matches;
   const prerendered=summary && matchesArticleDataSource(root.dataset.readingSrc,summary.dataSrc) && root.dataset.readingLang===lang && root.querySelector('.article-body');
   if (prerendered) {

@@ -12,7 +12,7 @@ import {navigationItems} from '../src/portfolio/navigation.mjs';
 
 const shell = () => readFileSync(new URL('../public/article.html',import.meta.url),'utf8').replace(/\r\n/g,'\n');
 
-function localizedDocument(template,{lang,slug,title,intro,main,classes,dataSrc}) {
+function localizedDocument(template,{lang,slug,title,intro,main,classes,dataSrc,edition = false}) {
   const archive = !slug, page = archive ? 'blog' : 'article';
   const entryFile = localizedEntryFile(page+'.html',lang);
   const url = archive ? entryFile+'?lang=' + lang : articleHref(slug,lang,siteOrigin);
@@ -25,6 +25,7 @@ function localizedDocument(template,{lang,slug,title,intro,main,classes,dataSrc}
     .replace('<body data-page="article">',`<body data-page="${page}" data-current-page="${page}">`)
     .replace(/<main id="main"[\s\S]*?<\/main>/,()=>`<main id="main" tabindex="-1" class="page-layout ${classes}" data-reading-lang="${lang}" data-reading-post="${slug||''}"${dataSrc?` data-reading-src="${esc(dataSrc)}"`:''}>${main}</main>`)
     .replace(/<noscript>[\s\S]*?<\/noscript>/,()=>`<noscript><nav class="noscript" aria-label="${lang==='fa'?'صفحه‌ها':'Pages'}">${navMarkup} <a href="/${archive?'blog.html?lang=':'article.html?post='+slug+'&amp;lang='}${lang==='fa'?'en':'fa'}">${lang==='fa'?'English':'فارسی'}</a></nav></noscript>`);
+  if (edition) html = html.replace('</head>', '  <link id="journal-reading-style" rel="stylesheet" href="/journal-reading.css">\n</head>');
   if (archive) html = html
     .replace('portfolio.js?v=20261110-recovery','portfolio.js?v=20261117-journal')
     .replace(/  <link rel="stylesheet" href="blog\.css[^"]*">\n/, '')
@@ -79,7 +80,8 @@ export function buildReadingPages(items){
         return basic ?? `<div data-reading-slot>${staticBlock(block,lang,rich)}</div>`;
       },date,sourceCard});
       files.set(`reading/${lang}/${post.slug}.html`,localizedDocument(template,{lang,slug:post.slug,dataSrc,title:post[lang].seoTitle || post[lang].title,
-        intro:post[lang].excerpt,main,classes:'article-page'+(post[lang].subtitle?' editorial-story':'')}));
+        intro:post[lang].excerpt,main,edition:post.layout === 'journal-reading',
+        classes:'article-page'+(post[lang].subtitle?' editorial-story':'')+(post.layout === 'journal-reading'?' reading-edition':'')}));
     }
   }
   return files;
